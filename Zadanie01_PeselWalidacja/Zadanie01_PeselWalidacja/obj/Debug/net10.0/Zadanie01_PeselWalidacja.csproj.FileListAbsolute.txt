@@ -1,0 +1,14 @@
+C:\Users\bambu\source\repos\Zadanie01_PeselWalidacja\Zadanie01_PeselWalidacja\bin\Debug\net10.0\Zadanie01_PeselWalidacja.exe
+C:\Users\bambu\source\repos\Zadanie01_PeselWalidacja\Zadanie01_PeselWalidacja\bin\Debug\net10.0\Zadanie01_PeselWalidacja.deps.json
+C:\Users\bambu\source\repos\Zadanie01_PeselWalidacja\Zadanie01_PeselWalidacja\bin\Debug\net10.0\Zadanie01_PeselWalidacja.runtimeconfig.json
+C:\Users\bambu\source\repos\Zadanie01_PeselWalidacja\Zadanie01_PeselWalidacja\bin\Debug\net10.0\Zadanie01_PeselWalidacja.dll
+C:\Users\bambu\source\repos\Zadanie01_PeselWalidacja\Zadanie01_PeselWalidacja\bin\Debug\net10.0\Zadanie01_PeselWalidacja.pdb
+C:\Users\bambu\source\repos\Zadanie01_PeselWalidacja\Zadanie01_PeselWalidacja\obj\Debug\net10.0\Zadanie01_PeselWalidacja.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\bambu\source\repos\Zadanie01_PeselWalidacja\Zadanie01_PeselWalidacja\obj\Debug\net10.0\Zadanie01_PeselWalidacja.AssemblyInfoInputs.cache
+C:\Users\bambu\source\repos\Zadanie01_PeselWalidacja\Zadanie01_PeselWalidacja\obj\Debug\net10.0\Zadanie01_PeselWalidacja.AssemblyInfo.cs
+C:\Users\bambu\source\repos\Zadanie01_PeselWalidacja\Zadanie01_PeselWalidacja\obj\Debug\net10.0\Zadanie01_PeselWalidacja.csproj.CoreCompileInputs.cache
+C:\Users\bambu\source\repos\Zadanie01_PeselWalidacja\Zadanie01_PeselWalidacja\obj\Debug\net10.0\Zadanie01_PeselWalidacja.dll
+C:\Users\bambu\source\repos\Zadanie01_PeselWalidacja\Zadanie01_PeselWalidacja\obj\Debug\net10.0\refint\Zadanie01_PeselWalidacja.dll
+C:\Users\bambu\source\repos\Zadanie01_PeselWalidacja\Zadanie01_PeselWalidacja\obj\Debug\net10.0\Zadanie01_PeselWalidacja.pdb
+C:\Users\bambu\source\repos\Zadanie01_PeselWalidacja\Zadanie01_PeselWalidacja\obj\Debug\net10.0\Zadanie01_PeselWalidacja.genruntimeconfig.cache
+C:\Users\bambu\source\repos\Zadanie01_PeselWalidacja\Zadanie01_PeselWalidacja\obj\Debug\net10.0\ref\Zadanie01_PeselWalidacja.dll

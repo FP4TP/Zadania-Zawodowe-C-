@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\bambu\\source\\repos\\Suma element\u00F3w\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{32321F04-0963-4846-B77F-B9678B78798E}|Suma element\u00F3w\\Suma element\u00F3w.csproj|c:\\users\\bambu\\source\\repos\\suma element\u00F3w\\suma element\u00F3w\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32321F04-0963-4846-B77F-B9678B78798E}|Suma element\u00F3w\\Suma element\u00F3w.csproj|solutionrelative:suma element\u00F3w\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\bambu\\source\\repos\\Suma element\u00F3w\\Suma element\u00F3w\\Program.cs",
+              "RelativeDocumentMoniker": "Suma element\u00F3w\\Program.cs",
+              "ToolTip": "C:\\Users\\bambu\\source\\repos\\Suma element\u00F3w\\Suma element\u00F3w\\Program.cs",
+              "RelativeToolTip": "Suma element\u00F3w\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T16:59:56.598Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
